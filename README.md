@@ -26,3 +26,7 @@ API 获得该商家的菜品 https://www.meituan.com/meishi/1813845875/
 
 TODO
 饿了么在上传 excel 文件后, 需要导出门店商品来得到条形码，然后生成图片，因为饿了么傻逼玩意儿解析图片名称做得实在太傻逼了
+
+## 许可证
+
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) 许可证。详见 [LICENSE](LICENSE) 文件。
